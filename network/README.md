@@ -17,11 +17,12 @@ It contains 18 frames, of which these are the ones analysed in the report:
 | 4 | ICMP | 10.9.9.2 | 10.9.9.1 | - | Echo reply, type 0, sequence 1 |
 | 11 | ICMP | 10.9.9.1 | 10.9.9.2 | - | Echo request, sequence 4 |
 | 12 | ICMP | 10.9.9.2 | 10.9.9.1 | - | Echo reply, sequence 4 |
-| 13 | DNS | 10.9.9.1 | 10.9.9.2 | 58718 -> 53 | Standard query A example.com |
-| 14 | DNS | 10.9.9.2 | 10.9.9.1 | 53 -> 58718 | Standard query response, 1 answer |
+| 13 | DNS | 10.9.9.1 | 10.9.9.2 | 33620 -> 53 | Standard query A example.com |
+| 14 | DNS | 10.9.9.2 | 10.9.9.1 | 53 -> 33620 | Standard query response, 1 answer |
 
-The remaining frames are four more ICMP pairs and some IPv6 neighbour
-advertisement traffic that the kernel emitted on the link while the capture was
+The remaining frames are two more ICMP pairs (sequences 2 and 3), a second ARP
+exchange at the end of the run, and four IPv6 neighbour solicitation and
+multicast report frames that the kernel emitted on the link while the capture was
 running. They are left in the file rather than filtered out, because a capture
 that has been trimmed is no longer evidence of what the interface actually saw.
 
