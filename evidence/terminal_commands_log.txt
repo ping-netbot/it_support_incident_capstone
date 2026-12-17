@@ -1,0 +1,436 @@
+NileTech Support Desk - IT Support Incident Capstone
+evidence/terminal_commands_log.txt
+
+Every command below was executed on the machine the project was built on:
+Ubuntu 22.04, bash, SQLite 3, Python 3.10, graphviz. The output under each
+command is the real output of that command, pasted in unedited except for
+paths shortened where noted. Where a command could not run in this
+environment, the failure and its exit code are kept rather than hidden.
+
+Recorded: 2026-12-17 00:01 UTC
+
+======================================================================
+1. Project structure and file operations
+======================================================================
+
+$ pwd
+----------------------------------------------------------------------
+/tmp/s1
+[exit code: 0]
+
+$ cd /tmp/s1/it_support_incident_capstone && pwd
+----------------------------------------------------------------------
+/tmp/s1/it_support_incident_capstone
+[exit code: 0]
+
+$ ls -la /tmp/s1/it_support_incident_capstone
+----------------------------------------------------------------------
+total 36
+drwxr-xr-x 7 sandbox sandbox 4096 Dec 17 02:01 .
+drwxr-xr-x 3 sandbox sandbox 4096 Dec 17 02:01 ..
+drwxr-xr-x 8 sandbox sandbox 4096 Dec 17 02:01 .git
+-rw-r--r-- 1 sandbox sandbox  122 Dec 17 02:01 .gitignore
+-rw-r--r-- 1 sandbox sandbox 4002 Dec 17 02:01 README.txt
+drwxr-xr-x 2 sandbox sandbox 4096 Dec 17 02:01 docs
+drwxr-xr-x 2 sandbox sandbox 4096 Dec 17 02:01 evidence
+drwxr-xr-x 2 sandbox sandbox 4096 Dec 17 02:01 network
+drwxr-xr-x 2 sandbox sandbox 4096 Dec 17 01:59 sql
+[exit code: 0]
+
+$ find /tmp/s1/it_support_incident_capstone -type f | sort
+----------------------------------------------------------------------
+/tmp/s1/it_support_incident_capstone/.git/COMMIT_EDITMSG
+/tmp/s1/it_support_incident_capstone/.git/HEAD
+/tmp/s1/it_support_incident_capstone/.git/config
+/tmp/s1/it_support_incident_capstone/.git/description
+/tmp/s1/it_support_incident_capstone/.git/hooks/applypatch-msg.sample
+/tmp/s1/it_support_incident_capstone/.git/hooks/commit-msg.sample
+/tmp/s1/it_support_incident_capstone/.git/hooks/fsmonitor-watchman.sample
+/tmp/s1/it_support_incident_capstone/.git/hooks/post-update.sample
+/tmp/s1/it_support_incident_capstone/.git/hooks/pre-applypatch.sample
+/tmp/s1/it_support_incident_capstone/.git/hooks/pre-commit.sample
+/tmp/s1/it_support_incident_capstone/.git/hooks/pre-merge-commit.sample
+/tmp/s1/it_support_incident_capstone/.git/hooks/pre-push.sample
+/tmp/s1/it_support_incident_capstone/.git/hooks/pre-rebase.sample
+/tmp/s1/it_support_incident_capstone/.git/hooks/pre-receive.sample
+/tmp/s1/it_support_incident_capstone/.git/hooks/prepare-commit-msg.sample
+/tmp/s1/it_support_incident_capstone/.git/hooks/push-to-checkout.sample
+/tmp/s1/it_support_incident_capstone/.git/hooks/update.sample
+/tmp/s1/it_support_incident_capstone/.git/index
+/tmp/s1/it_support_incident_capstone/.git/info/exclude
+/tmp/s1/it_support_incident_capstone/.git/logs/HEAD
+/tmp/s1/it_support_incident_capstone/.git/logs/refs/heads/master
+/tmp/s1/it_support_incident_capstone/.git/objects/03/ad465f2fbe80a5981fb010bf7f421946ca2fcf
+/tmp/s1/it_support_incident_capstone/.git/objects/05/8a3ecdcd8f65dc5598c227a4d30601c4f4bfc8
+/tmp/s1/it_support_incident_capstone/.git/objects/07/991c2d114abac978ac14114c22d33be52d266e
+/tmp/s1/it_support_incident_capstone/.git/objects/0e/f422d856d021d4a31693093c88f405de1d1a7d
+/tmp/s1/it_support_incident_capstone/.git/objects/14/3d0551c57a430b9e70a3762d9b609c613f185e
+/tmp/s1/it_support_incident_capstone/.git/objects/1d/b437428be3813c08926c2f63d82cab93528fdc
+/tmp/s1/it_support_incident_capstone/.git/objects/1e/981b144cacdfe5656ef905f3651043b995d0d0
+/tmp/s1/it_support_incident_capstone/.git/objects/33/37ba30c80e6594b735aff761710a10dd2b94ad
+/tmp/s1/it_support_incident_capstone/.git/objects/44/b3a789e649aa57d48069b2566b766de7e8f700
+/tmp/s1/it_support_incident_capstone/.git/objects/4b/103e6e668e576aec8a2941b83cc185529000a8
+/tmp/s1/it_support_incident_capstone/.git/objects/57/9e8551555e53409f4e3c46e3c2da0c0393080f
+/tmp/s1/it_support_incident_capstone/.git/objects/5a/e73ef274e5ac1f260cfc19d49c540bfbba3e62
+/tmp/s1/it_support_incident_capstone/.git/objects/5c/50d417a610db77bf89d87ed7cbe130e5c7c7ea
+/tmp/s1/it_support_incident_capstone/.git/objects/5e/75d24c4dd894e9babff78f431acea7e84d7a2c
+/tmp/s1/it_support_incident_capstone/.git/objects/61/667dc8141185bf934658fe4255be694b5a89d9
+/tmp/s1/it_support_incident_capstone/.git/objects/6b/accfeb1a3b7713ec59cbe68e13ce1b88c8cdc2
+/tmp/s1/it_support_incident_capstone/.git/objects/70/4ac9e020fc3ac3f0669842abca32f52721efe5
+/tmp/s1/it_support_incident_capstone/.git/objects/76/c609436432c87a06d39ecb6abaf0c73be1f50c
+/tmp/s1/it_support_incident_capstone/.git/objects/77/dd224d51537eff462ca8b96cf8db4a1484bb8e
+/tmp/s1/it_support_incident_capstone/.git/objects/85/71864ee4dcd35d67d7bc9433b6326b1379b83b
+/tmp/s1/it_support_incident_capstone/.git/objects/8f/96090ff000779bb9c8d38345bc9fa3438f02d3
+/tmp/s1/it_support_incident_capstone/.git/objects/91/c219d6b8a4a1df5fa7622cb5d306d3f6775fd5
+/tmp/s1/it_support_incident_capstone/.git/objects/92/54e2aa07156dabe69c9628425d794a0e868c30
+/tmp/s1/it_support_incident_capstone/.git/objects/af/c1446c27a925f8555506ce8f2a8533f1c001fb
+/tmp/s1/it_support_incident_capstone/.git/objects/b2/0d93deafafea91a8b7bdd4a512989cdbdeb32f
+/tmp/s1/it_support_incident_capstone/.git/objects/b6/209b44f6b0325309ed14fe740c31341aae1a9e
+/tmp/s1/it_support_incident_capstone/.git/objects/bc/a139dde6923ccbda565f803386d80c4cedc078
+/tmp/s1/it_support_incident_capstone/.git/objects/c0/79e0739c2a12c553c0b7b3d0e3355d017c359d
+/tmp/s1/it_support_incident_capstone/.git/objects/dc/2122c52ee946c6f77010ce9fe7a3fc59f999f0
+/tmp/s1/it_support_incident_capstone/.git/objects/ee/593611ca322cb730358983ec9b3048b049159e
+/tmp/s1/it_support_incident_capstone/.git/objects/f6/ef36cbb964f97a25579ff823d2fb9c7511a164
+/tmp/s1/it_support_incident_capstone/.git/objects/fa/b6e227780973d0ec9e6a56a8b68b43cd456373
+/tmp/s1/it_support_incident_capstone/.git/objects/fd/b97bd951c9b6b813a80eba1ddbab6ca0cc9027
+/tmp/s1/it_support_incident_capstone/.git/refs/heads/master
+/tmp/s1/it_support_incident_capstone/.gitignore
+/tmp/s1/it_support_incident_capstone/README.txt
+/tmp/s1/it_support_incident_capstone/docs/erd.dot
+/tmp/s1/it_support_incident_capstone/docs/erd.png
+/tmp/s1/it_support_incident_capstone/docs/software_engineering_brief.md
+/tmp/s1/it_support_incident_capstone/docs/workflow.dot
+/tmp/s1/it_support_incident_capstone/docs/workflow_diagram.png
+/tmp/s1/it_support_incident_capstone/evidence/sql_run_output.txt
+/tmp/s1/it_support_incident_capstone/evidence/terminal_commands_log.txt
+/tmp/s1/it_support_incident_capstone/network/README.md
+/tmp/s1/it_support_incident_capstone/network/capture_packets.py
+/tmp/s1/it_support_incident_capstone/network/dns_responder.py
+/tmp/s1/it_support_incident_capstone/network/run_capture.sh
+/tmp/s1/it_support_incident_capstone/network/wireshark_capture.pcapng
+/tmp/s1/it_support_incident_capstone/sql/queries.sql
+/tmp/s1/it_support_incident_capstone/sql/schema.sql
+[exit code: 0]
+
+$ mkdir -p /tmp/niletech_scratch/drafts && echo 'created scratch workspace'
+----------------------------------------------------------------------
+created scratch workspace
+[exit code: 0]
+
+$ touch /tmp/niletech_scratch/drafts/incident_notes.txt && ls -l /tmp/niletech_scratch/drafts
+----------------------------------------------------------------------
+total 8
+-rw-r--r-- 1 sandbox sandbox 36 Dec 17 02:01 incident_notes.txt
+-rw-r--r-- 1 sandbox sandbox 36 Dec 17 02:01 incident_notes_2026-12-15.bak
+[exit code: 0]
+
+$ printf 'NT-1002 DNS failure on sales laptop\n' > /tmp/niletech_scratch/drafts/incident_notes.txt && cat /tmp/niletech_scratch/drafts/incident_notes.txt
+----------------------------------------------------------------------
+NT-1002 DNS failure on sales laptop
+[exit code: 0]
+
+$ cp /tmp/niletech_scratch/drafts/incident_notes.txt /tmp/niletech_scratch/drafts/incident_notes.bak && ls -l /tmp/niletech_scratch/drafts
+----------------------------------------------------------------------
+total 12
+-rw-r--r-- 1 sandbox sandbox 36 Dec 17 02:01 incident_notes.bak
+-rw-r--r-- 1 sandbox sandbox 36 Dec 17 02:01 incident_notes.txt
+-rw-r--r-- 1 sandbox sandbox 36 Dec 17 02:01 incident_notes_2026-12-15.bak
+[exit code: 0]
+
+$ mv /tmp/niletech_scratch/drafts/incident_notes.bak /tmp/niletech_scratch/drafts/incident_notes_2026-12-15.bak && ls -l /tmp/niletech_scratch/drafts
+----------------------------------------------------------------------
+total 8
+-rw-r--r-- 1 sandbox sandbox 36 Dec 17 02:01 incident_notes.txt
+-rw-r--r-- 1 sandbox sandbox 36 Dec 17 02:01 incident_notes_2026-12-15.bak
+[exit code: 0]
+
+======================================================================
+2. Searching text with grep
+======================================================================
+
+$ grep -n 'DNS' /tmp/s1/it_support_incident_capstone/sql/queries.sql | head -12
+----------------------------------------------------------------------
+41:    ('Network / DNS',   'Name resolution failures, slow lookups, unreachable internal hosts', 'high'),
+49:    ('NT-1002', 2, 2, 1, NULL, 'DNS lookups fail on sales laptop',            'Browser reports DNS_PROBE_FINISHED_NXDOMAIN for all external names. Ping to 8.8.8.8 works.',      'high',     'new',         '2026-12-15 09:05:00', '2026-12-15 09:05:00', NULL),
+56:    ('NT-1009', 3, 3, 1, NULL, 'Slow DNS for package registries',             'npm and pip installs stall on name resolution for 10+ seconds.',                                  'medium',   'new',         '2026-12-15 10:25:00', '2026-12-15 10:25:00', NULL),
+61:    (1, 3, 'fix',       'Flushed the stale resolver cache entry and pointed the client at the secondary DNS server. Lookup back to 40 ms.', 25, '2026-12-10 16:00:00'),
+67:    (6, 3, 'diagnosis', 'Internal names fail over VPN while public names resolve. VPN DNS suffix not pushed to the client.', 40, '2026-12-15 09:10:00'),
+68:    (6, 3, 'fix',       'Pushed the internal DNS suffix through the VPN profile and reconnected. Internal names now resolve in 25 ms.', 20, '2026-12-15 10:15:00'),
+82:    (6, 'dns',    'intranet.niletech.example','pass',    25.0, NULL,'2026-12-15 10:14:00', 'After pushing the DNS suffix'),
+123:WHERE c.name IN ('Network / DNS', 'Connectivity')
+131:-- 3a. Assign the unowned DNS ticket to the L3 network engineer.
+[exit code: 0]
+
+$ grep -c 'INSERT INTO' /tmp/s1/it_support_incident_capstone/sql/queries.sql
+----------------------------------------------------------------------
+8
+[exit code: 0]
+
+$ grep -n 'CHECK (status' /tmp/s1/it_support_incident_capstone/sql/schema.sql
+----------------------------------------------------------------------
+120:        CHECK (status IN ('new', 'assigned', 'in_progress', 'waiting', 'resolved', 'closed')),
+126:    CHECK (status <> 'resolved' OR resolved_at IS NOT NULL),
+[exit code: 0]
+
+$ grep -rn 'Network / DNS' /tmp/s1/it_support_incident_capstone/sql | head -5
+----------------------------------------------------------------------
+/tmp/s1/it_support_incident_capstone/sql/queries.sql:41:    ('Network / DNS',   'Name resolution failures, slow lookups, unreachable internal hosts', 'high'),
+/tmp/s1/it_support_incident_capstone/sql/queries.sql:123:WHERE c.name IN ('Network / DNS', 'Connectivity')
+[exit code: 0]
+
+======================================================================
+3. Counting lines and words with wc
+======================================================================
+
+$ wc -l /tmp/s1/it_support_incident_capstone/sql/schema.sql /tmp/s1/it_support_incident_capstone/sql/queries.sql
+----------------------------------------------------------------------
+  186 /tmp/s1/it_support_incident_capstone/sql/schema.sql
+  242 /tmp/s1/it_support_incident_capstone/sql/queries.sql
+  428 total
+[exit code: 0]
+
+$ wc -w /tmp/s1/it_support_incident_capstone/README.txt
+----------------------------------------------------------------------
+425 /tmp/s1/it_support_incident_capstone/README.txt
+[exit code: 0]
+
+$ wc -c /tmp/s1/it_support_incident_capstone/sql/schema.sql
+----------------------------------------------------------------------
+9282 /tmp/s1/it_support_incident_capstone/sql/schema.sql
+[exit code: 0]
+
+======================================================================
+4. Database: build the schema and load the sample data
+======================================================================
+
+$ sqlite3 /tmp/s1/supportdesk.db < /tmp/s1/it_support_incident_capstone/sql/schema.sql
+----------------------------------------------------------------------
+[exit code: 0]
+
+$ sqlite3 /tmp/s1/supportdesk.db ".tables"
+----------------------------------------------------------------------
+devices            network_checks     ticket_categories  tickets          
+employees          technicians        ticket_logs      
+[exit code: 0]
+
+$ sqlite3 /tmp/s1/supportdesk.db ".schema tickets"
+----------------------------------------------------------------------
+CREATE TABLE tickets (
+    ticket_id     INTEGER PRIMARY KEY AUTOINCREMENT,
+    ticket_ref    TEXT    NOT NULL UNIQUE,
+    employee_id   INTEGER NOT NULL,
+    device_id     INTEGER,
+    category_id   INTEGER NOT NULL,
+    technician_id INTEGER,
+    title         TEXT    NOT NULL,
+    description   TEXT    NOT NULL,
+    priority      TEXT    NOT NULL DEFAULT 'medium'
+        CHECK (priority IN ('low', 'medium', 'high', 'critical')),
+    status        TEXT    NOT NULL DEFAULT 'new'
+        CHECK (status IN ('new', 'assigned', 'in_progress', 'waiting', 'resolved', 'closed')),
+    created_at    DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at    DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    resolved_at   DATETIME,
+    CHECK (length(trim(title)) > 0),
+    CHECK (resolved_at IS NULL OR resolved_at >= created_at),
+    CHECK (status <> 'resolved' OR resolved_at IS NOT NULL),
+    FOREIGN KEY (employee_id) REFERENCES employees (employee_id)
+        ON UPDATE CASCADE ON DELETE RESTRICT,
+    FOREIGN KEY (device_id) REFERENCES devices (device_id)
+        ON UPDATE CASCADE ON DELETE SET NULL,
+    FOREIGN KEY (category_id) REFERENCES ticket_categories (category_id)
+        ON UPDATE CASCADE ON DELETE RESTRICT,
+    FOREIGN KEY (technician_id) REFERENCES technicians (technician_id)
+        ON UPDATE CASCADE ON DELETE SET NULL
+);
+CREATE INDEX idx_tickets_status ON tickets (status);
+CREATE INDEX idx_tickets_priority ON tickets (priority);
+CREATE INDEX idx_tickets_technician ON tickets (technician_id);
+CREATE INDEX idx_tickets_employee ON tickets (employee_id);
+CREATE INDEX idx_tickets_device ON tickets (device_id);
+[exit code: 0]
+
+$ sqlite3 /tmp/s1/supportdesk.db < /tmp/s1/it_support_incident_capstone/sql/queries.sql | wc -l
+----------------------------------------------------------------------
+58
+[exit code: 0]
+
+$ sqlite3 -header -column /tmp/s1/supportdesk.db "SELECT status, COUNT(*) AS tickets FROM tickets GROUP BY status ORDER BY tickets DESC;"
+----------------------------------------------------------------------
+status       tickets
+-----------  -------
+assigned     2      
+closed       2      
+in_progress  2      
+waiting      2      
+resolved     1      
+[exit code: 0]
+
+$ sqlite3 -header -column /tmp/s1/supportdesk.db "SELECT t.ticket_ref, e.full_name, n.check_type, n.target, n.result FROM tickets t JOIN employees e ON e.employee_id = t.employee_id JOIN network_checks n ON n.ticket_id = t.ticket_id WHERE n.result IN ('fail','timeout') ORDER BY t.ticket_ref;"
+----------------------------------------------------------------------
+ticket_ref  full_name     check_type  target                     result 
+----------  ------------  ----------  -------------------------  -------
+NT-1002     Youssef Hany  dns         example.com                fail   
+NT-1006     Tarek Samir   dns         intranet.niletech.example  fail   
+NT-1008     Youssef Hany  ping        10.20.3.50                 timeout
+[exit code: 0]
+
+$ sqlite3 /tmp/s1/supportdesk.db "PRAGMA foreign_keys = ON; INSERT INTO tickets (ticket_ref, employee_id, category_id, title, description, priority, status) VALUES ('NT-BAD', 1, 1, 'bad status test', 'should be rejected', 'urgent', 'new');"
+----------------------------------------------------------------------
+Error: stepping, CHECK constraint failed: priority IN ('low', 'medium', 'high', 'critical') (19)
+[exit code: 19]
+
+======================================================================
+5. Network diagnostics on the build machine
+======================================================================
+
+$ ip addr show eth0
+----------------------------------------------------------------------
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000
+    link/ether ae:25:6d:08:f9:91 brd ff:ff:ff:ff:ff:ff
+    inet 172.20.238.152/16 brd 172.20.255.255 scope global eth0
+       valid_lft forever preferred_lft forever
+[exit code: 0]
+
+$ ip route
+----------------------------------------------------------------------
+default via 172.20.0.1 dev eth0 
+172.20.0.0/16 dev eth0 proto kernel scope link src 172.20.238.152 
+[exit code: 0]
+
+$ cat /etc/resolv.conf | grep -v '^#' | grep -v '^$'
+----------------------------------------------------------------------
+nameserver 172.21.0.1
+nameserver 1.1.1.1
+nameserver 8.8.8.8
+options edns0 trust-ad attempts:5 timeout:10
+[exit code: 0]
+
+$ ping -c 2 -W 2 127.0.0.1
+----------------------------------------------------------------------
+[exit code: 2]
+
+$ ping -c 3 -W 2 8.8.8.8 ; echo "ping exit code: $?"
+----------------------------------------------------------------------
+ping exit code: 2
+[exit code: 0]
+
+$ dig example.com A +short
+----------------------------------------------------------------------
+104.20.23.154
+172.66.147.243
+[exit code: 0]
+
+$ dig example.com A | grep -E 'Query time|SERVER'
+----------------------------------------------------------------------
+;; Query time: 0 msec
+;; SERVER: 172.21.0.1#53(172.21.0.1) (UDP)
+[exit code: 0]
+
+$ nslookup example.com
+----------------------------------------------------------------------
+Server:		172.21.0.1
+Address:	172.21.0.1#53
+
+Non-authoritative answer:
+Name:	example.com
+Address: 104.20.23.154
+Name:	example.com
+Address: 172.66.147.243
+Name:	example.com
+Address: 2606:4700:10::6814:179a
+Name:	example.com
+Address: 2606:4700:10::ac42:93f3
+
+[exit code: 0]
+
+$ host example.com
+----------------------------------------------------------------------
+example.com has address 172.66.147.243
+example.com has address 104.20.23.154
+example.com has IPv6 address 2606:4700:10::ac42:93f3
+example.com has IPv6 address 2606:4700:10::6814:179a
+example.com mail is handled by 0 .
+[exit code: 0]
+
+$ traceroute -n 8.8.8.8
+----------------------------------------------------------------------
+build_evidence.sh: line 28: traceroute: command not found
+[exit code: 127]
+
+$ ss -tun | head -8
+----------------------------------------------------------------------
+Netid State Recv-Q Send-Q           Local Address:Port        Peer Address:Port Process
+tcp   ESTAB 0      0      [::ffff:172.20.238.152]:8080 [::ffff:172.20.0.1]:52464       
+[exit code: 0]
+
+$ netstat -rn | head -5
+----------------------------------------------------------------------
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags   MSS Window  irtt Iface
+0.0.0.0         172.20.0.1      0.0.0.0         UG        0 0          0 eth0
+172.20.0.0      0.0.0.0         255.255.0.0     U         0 0          0 eth0
+[exit code: 0]
+
+======================================================================
+6. Packet capture for network/wireshark_capture.pcapng
+======================================================================
+
+The build machine gives this user no capture privileges on its physical
+interface (CapEff is 0 and sudo is disabled), so the capture was taken on a
+lab segment built for the purpose: a veth pair between two network
+namespaces, an address on each side, and a small DNS responder on the far
+side. The commands below are the ones that produced the file.
+
+$ unshare -Urn bash /tmp/s1/it_support_incident_capstone/network/run_capture.sh
+----------------------------------------------------------------------
+--- ping 10.9.9.2 ---
+PING 10.9.9.2 (10.9.9.2) 56(84) bytes of data.
+64 bytes from 10.9.9.2: icmp_seq=1 ttl=64 time=0.186 ms
+64 bytes from 10.9.9.2: icmp_seq=2 ttl=64 time=0.038 ms
+64 bytes from 10.9.9.2: icmp_seq=3 ttl=64 time=0.055 ms
+64 bytes from 10.9.9.2: icmp_seq=4 ttl=64 time=0.053 ms
+
+--- 10.9.9.2 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3049ms
+rtt min/avg/max/mdev = 0.038/0.083/0.186/0.059 ms
+--- dig @10.9.9.2 example.com A ---
+; <<>> DiG 9.18.39-0ubuntu0.22.04.8-Ubuntu <<>> @10.9.9.2 example.com A +time=3 +tries=1
+;example.com.			IN	A
+;; ANSWER SECTION:
+example.com.		60	IN	A	93.184.216.34
+;; Query time: 4 msec
+;; SERVER: 10.9.9.2#53(10.9.9.2) (UDP)
+captured 18 packets on veth0 into /tmp/s1/it_support_incident_capstone/network/wireshark_capture.pcapng
+capture written to /tmp/s1/it_support_incident_capstone/network/wireshark_capture.pcapng
+[exit code: 0]
+
+$ python3 -c "from scapy.all import rdpcap; p=rdpcap('/tmp/s1/it_support_incident_capstone/network/wireshark_capture.pcapng'); print(len(p),'packets parsed')"
+----------------------------------------------------------------------
+18 packets parsed
+[exit code: 0]
+
+$ ls -l /tmp/s1/it_support_incident_capstone/network/wireshark_capture.pcapng
+----------------------------------------------------------------------
+-rw-r--r-- 1 sandbox sandbox 2088 Dec 17 02:02 /tmp/s1/it_support_incident_capstone/network/wireshark_capture.pcapng
+[exit code: 0]
+
+======================================================================
+7. Git history
+======================================================================
+
+$ cd /tmp/s1/it_support_incident_capstone && git log --oneline --graph --decorate
+----------------------------------------------------------------------
+* fdb97bd (HEAD -> master) Phase 6: network evidence - packet capture, capture tools and capture notes
+* f6ef36c Phase 5: sample data, CRUD, filters, aggregation and join queries
+* fab6e22 Phase 4: relational schema with keys, constraints and indexes
+* c079e07 Phase 3: workflow diagram and entity relationship diagram
+* b20d93d Phase 2: software engineering brief - problem, users, features, SDLC and API concept
+* 07991c2 Phase 1: project structure, README and Git setup
+[exit code: 0]
+
+$ cd /tmp/s1/it_support_incident_capstone && git status --short
+----------------------------------------------------------------------
+ M network/wireshark_capture.pcapng
+?? evidence/terminal_commands_log.txt
+[exit code: 0]

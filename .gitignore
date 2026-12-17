@@ -1,0 +1,8 @@
+# Local database files produced while testing the SQL scripts
+*.db
+*.db-journal
+*.sqlite
+
+# Scratch files
+/tmp/
+.DS_Store

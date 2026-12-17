@@ -1,0 +1,58 @@
+NT-1006|Remote worker cannot reach intranet by name|Tarek Samir|Dina Salah|critical|in_progress|2026-12-15 07:50:00
+NT-1002|DNS lookups fail on sales laptop|Youssef Hany|unassigned|high|new|2026-12-15 09:05:00
+NT-1004|Desktop does not wake from sleep|Omar Fathy|Hassan Ali|medium|assigned|2026-12-13 08:15:00
+NT-1003|Wi-Fi drops every 20 minutes in Alexandria|Salma Nabil|Karim Mostafa|medium|in_progress|2026-12-14 11:10:00
+NT-1009|Slow DNS for package registries|Salma Nabil|unassigned|medium|new|2026-12-15 10:25:00
+NT-1005|Payroll add-in missing from Excel|Hana Kamal|Nour Ibrahim|low|waiting|2026-12-09 15:45:00
+NT-1010|Laptop battery drains in under an hour|Omar Fathy|Hassan Ali|low|waiting|2026-12-12 16:40:00
+NT-1002|DNS lookups fail on sales laptop|high|new|2026-12-15 09:05:00
+NT-1006|Remote worker cannot reach intranet by name|critical|in_progress|2026-12-15 07:50:00
+NT-1001|Internal portal resolves slowly after lunch|high|resolved|2026-12-10 13:20:00
+NT-1002|DNS lookups fail on sales laptop|Network / DNS|2|1
+NT-1006|Remote worker cannot reach intranet by name|Network / DNS|3|1
+NT-1008|Printer on third floor unreachable|Connectivity|2|1
+NT-1001|Internal portal resolves slowly after lunch|Network / DNS|3|0
+NT-1003|Wi-Fi drops every 20 minutes in Alexandria|Connectivity|1|0
+NT-1009|Slow DNS for package registries|Network / DNS|1|0
+0
+assigned|2
+closed|2
+in_progress|2
+waiting|2
+resolved|1
+Network / DNS|3|33.3
+Connectivity|2|22.2
+Hardware|2|22.2
+Software|1|11.1
+Account Access|1|11.1
+Dina Salah|L3|2|65
+Hassan Ali|L1|2|20
+Karim Mostafa|L2|1|35
+Nour Ibrahim|L1|1|5
+high|1|2.75
+medium|1|2.67
+low|1|0.58
+NT-1001|Mariam Adel|fin-madel-lt|Windows 11 Pro|closed
+NT-1002|Youssef Hany|sal-yhany-lt|Windows 11 Pro|assigned
+NT-1003|Salma Nabil|eng-snabil-lt|Ubuntu 24.04|in_progress
+NT-1004|Omar Fathy|eng-ofathy-dt|Windows 10 Pro|assigned
+NT-1005|Hana Kamal|hr-hkamal-lt|macOS 15.1|waiting
+NT-1006|Tarek Samir|fin-tsamir-lt|Windows 11 Pro|in_progress
+NT-1007|Mariam Adel|fin-madel-lt|Windows 11 Pro|closed
+NT-1008|Youssef Hany|sal-yhany-lt|Windows 11 Pro|resolved
+NT-1010|Omar Fathy|eng-ofathy-dt|Windows 10 Pro|waiting
+Dina Salah|Network / DNS|3
+Karim Mostafa|Connectivity|2
+Hassan Ali|Hardware|2
+Nour Ibrahim|Software|1
+Nour Ibrahim|Account Access|1
+NT-1001|Internal portal resolves slowly after lunch|ping|10.20.1.10|pass|12.0|2026-12-10 14:02:00
+NT-1001|Internal portal resolves slowly after lunch|dns|intranet.niletech.example|slow|6800.0|2026-12-10 14:04:00
+NT-1001|Internal portal resolves slowly after lunch|dns|intranet.niletech.example|pass|40.0|2026-12-10 16:01:00
+NT-1002|DNS lookups fail on sales laptop|ping|8.8.8.8|pass|28.0|2026-12-15 09:07:00
+NT-1002|DNS lookups fail on sales laptop|dns|example.com|fail||2026-12-15 09:08:00
+NT-1006|Remote worker cannot reach intranet by name|dns|intranet.niletech.example|fail||2026-12-15 08:05:00
+NT-1006|Remote worker cannot reach intranet by name|dns|example.com|pass|35.0|2026-12-15 08:06:00
+NT-1006|Remote worker cannot reach intranet by name|dns|intranet.niletech.example|pass|25.0|2026-12-15 10:14:00
+NT-1001|Mariam Adel|fin-madel-lt|Dina Salah|diagnosis|Ping to the portal IP answers in 12 ms; name lookup takes 6-9 s. Suspect resolver, not the host.|20
+NT-1001|Mariam Adel|fin-madel-lt|Dina Salah|fix|Flushed the stale resolver cache entry and pointed the client at the secondary DNS server. Lookup back to 40 ms.|25

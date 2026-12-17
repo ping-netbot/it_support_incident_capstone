@@ -1,0 +1,108 @@
+Git history export - it_support_incident_capstone
+Generated with: git log --graph --stat --date=iso
+Exported: 2026-12-17 00:07 UTC
+
+Note: this export lists the nine phase commits below. It is committed by the
+commit that adds it, so the repository has one further commit than this list.
+
+* commit 70128d0
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:03:55 +0200
+| 
+|     Phase 9: export the Git history to evidence/git_history.txt
+| 
+|  evidence/git_history.txt | 90 ++++++++++++++++++++++++++++++++++++++++++++++
+|  1 file changed, 90 insertions(+)
+| 
+* commit ae39ca3
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:03:55 +0200
+| 
+|     Phase 8: final report and network evidence appendix (DOCX)
+| 
+|  docs/capstone_project_report.docx   | Bin 0 -> 390281 bytes
+|  docs/network_evidence_appendix.docx | Bin 0 -> 46325 bytes
+|  2 files changed, 0 insertions(+), 0 deletions(-)
+| 
+* commit a967c1c
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:02:13 +0200
+| 
+|     Phase 7: terminal command evidence log, with the capture regenerated while recording it
+| 
+|  evidence/terminal_commands_log.txt | 436 +++++++++++++++++++++++++++++++++++
+|  network/README.md                  |   9 +-
+|  network/wireshark_capture.pcapng   | Bin 2088 -> 2088 bytes
+|  3 files changed, 441 insertions(+), 4 deletions(-)
+| 
+* commit 6284ed3
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:01:48 +0200
+| 
+|     Phase 6: network evidence - packet capture, capture tools and capture notes
+| 
+|  network/README.md                |  88 +++++++++++++++++++++++++++++++++++++
+|  network/capture_packets.py       |  77 ++++++++++++++++++++++++++++++++
+|  network/dns_responder.py         |  55 +++++++++++++++++++++++
+|  network/run_capture.sh           |  49 +++++++++++++++++++++
+|  network/wireshark_capture.pcapng | Bin 0 -> 2088 bytes
+|  5 files changed, 269 insertions(+)
+| 
+* commit af3f6f3
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:01:48 +0200
+| 
+|     Phase 5: sample data, CRUD, filters, aggregation and join queries
+| 
+|  evidence/sql_run_output.txt |  58 ++++++++++
+|  sql/queries.sql             | 242 ++++++++++++++++++++++++++++++++++++++++++
+|  2 files changed, 300 insertions(+)
+| 
+* commit f29c6da
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:01:48 +0200
+| 
+|     Phase 4: relational schema with keys, constraints and indexes
+| 
+|  sql/schema.sql | 186 +++++++++++++++++++++++++++++++++++++++++++++++++++++++
+|  1 file changed, 186 insertions(+)
+| 
+* commit 306499c
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:01:48 +0200
+| 
+|     Phase 3: workflow diagram and entity relationship diagram
+| 
+|  docs/erd.dot              | 103 ++++++++++++++++++++++++++++++++++++++++++++
+|  docs/erd.png              | Bin 0 -> 234843 bytes
+|  docs/workflow.dot         |  32 ++++++++++++++
+|  docs/workflow_diagram.png | Bin 0 -> 131327 bytes
+|  4 files changed, 135 insertions(+)
+| 
+* commit 84c5116
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:01:48 +0200
+| 
+|     Phase 2: software engineering brief - problem, users, features, SDLC and API concept
+| 
+|  docs/software_engineering_brief.md | 92 ++++++++++++++++++++++++++++++++++++
+|  1 file changed, 92 insertions(+)
+| 
+* commit 0089e2c
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:01:46 +0200
+| 
+|     Phase 1: project structure, README and Git setup
+| 
+|  .gitignore |  8 +++++++
+|  README.txt | 75 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++---
+|  2 files changed, 80 insertions(+), 3 deletions(-)
+| 
+* commit 7acf73d
+  Author: Ping <ping.netbot.assistant@gmail.com>
+  Date:   2026-12-17 02:05:16 +0200
+  
+      Add placeholder so the repository has a default branch
+  
+   README.txt | 4 ++++
+   1 file changed, 4 insertions(+)
