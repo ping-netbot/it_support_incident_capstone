@@ -1,11 +1,20 @@
 Git history export - it_support_incident_capstone
 Generated with: git log --graph --stat --date=iso
-Exported: 2026-12-17 00:03 UTC
+Exported: 2026-12-17 00:07 UTC
 
-Note: this file was exported after the phase commits and then committed, so the
-commit that adds it is the newest one in the repository.
+Note: this export lists the nine phase commits below. It is committed by the
+commit that adds it, so the repository has one further commit than this list.
 
-* commit 394eaf6
+* commit 70128d0
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:03:55 +0200
+| 
+|     Phase 9: export the Git history to evidence/git_history.txt
+| 
+|  evidence/git_history.txt | 90 ++++++++++++++++++++++++++++++++++++++++++++++
+|  1 file changed, 90 insertions(+)
+| 
+* commit ae39ca3
 | Author: ping-netbot <ping-netbot@users.noreply.github.com>
 | Date:   2026-12-17 02:03:55 +0200
 | 
@@ -15,7 +24,7 @@ commit that adds it is the newest one in the repository.
 |  docs/network_evidence_appendix.docx | Bin 0 -> 46325 bytes
 |  2 files changed, 0 insertions(+), 0 deletions(-)
 | 
-* commit c4fde84
+* commit a967c1c
 | Author: ping-netbot <ping-netbot@users.noreply.github.com>
 | Date:   2026-12-17 02:02:13 +0200
 | 
@@ -26,7 +35,7 @@ commit that adds it is the newest one in the repository.
 |  network/wireshark_capture.pcapng   | Bin 2088 -> 2088 bytes
 |  3 files changed, 441 insertions(+), 4 deletions(-)
 | 
-* commit fdb97bd
+* commit 6284ed3
 | Author: ping-netbot <ping-netbot@users.noreply.github.com>
 | Date:   2026-12-17 02:01:48 +0200
 | 
@@ -39,7 +48,7 @@ commit that adds it is the newest one in the repository.
 |  network/wireshark_capture.pcapng | Bin 0 -> 2088 bytes
 |  5 files changed, 269 insertions(+)
 | 
-* commit f6ef36c
+* commit af3f6f3
 | Author: ping-netbot <ping-netbot@users.noreply.github.com>
 | Date:   2026-12-17 02:01:48 +0200
 | 
@@ -49,7 +58,7 @@ commit that adds it is the newest one in the repository.
 |  sql/queries.sql             | 242 ++++++++++++++++++++++++++++++++++++++++++
 |  2 files changed, 300 insertions(+)
 | 
-* commit fab6e22
+* commit f29c6da
 | Author: ping-netbot <ping-netbot@users.noreply.github.com>
 | Date:   2026-12-17 02:01:48 +0200
 | 
@@ -58,7 +67,7 @@ commit that adds it is the newest one in the repository.
 |  sql/schema.sql | 186 +++++++++++++++++++++++++++++++++++++++++++++++++++++++
 |  1 file changed, 186 insertions(+)
 | 
-* commit c079e07
+* commit 306499c
 | Author: ping-netbot <ping-netbot@users.noreply.github.com>
 | Date:   2026-12-17 02:01:48 +0200
 | 
@@ -70,7 +79,7 @@ commit that adds it is the newest one in the repository.
 |  docs/workflow_diagram.png | Bin 0 -> 131327 bytes
 |  4 files changed, 135 insertions(+)
 | 
-* commit b20d93d
+* commit 84c5116
 | Author: ping-netbot <ping-netbot@users.noreply.github.com>
 | Date:   2026-12-17 02:01:48 +0200
 | 
@@ -79,12 +88,21 @@ commit that adds it is the newest one in the repository.
 |  docs/software_engineering_brief.md | 92 ++++++++++++++++++++++++++++++++++++
 |  1 file changed, 92 insertions(+)
 | 
-* commit 07991c2
-  Author: ping-netbot <ping-netbot@users.noreply.github.com>
-  Date:   2026-12-17 02:01:46 +0200
+* commit 0089e2c
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:01:46 +0200
+| 
+|     Phase 1: project structure, README and Git setup
+| 
+|  .gitignore |  8 +++++++
+|  README.txt | 75 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++---
+|  2 files changed, 80 insertions(+), 3 deletions(-)
+| 
+* commit 7acf73d
+  Author: Ping <ping.netbot.assistant@gmail.com>
+  Date:   2026-12-17 02:05:16 +0200
   
-      Phase 1: project structure, README and Git setup
+      Add placeholder so the repository has a default branch
   
-   .gitignore |  8 +++++++
-   README.txt | 73 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-   2 files changed, 81 insertions(+)
+   README.txt | 4 ++++
+   1 file changed, 4 insertions(+)
