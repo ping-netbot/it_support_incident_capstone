@@ -1,0 +1,32 @@
+digraph Workflow {
+  graph [rankdir=TB, splines=spline, nodesep=0.30, ranksep=0.35, fontname="Helvetica", bgcolor="white", pad=0.25];
+  node  [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=10, fillcolor="#EEF3FF", color="#2F4B8F"];
+  edge  [fontname="Helvetica", fontsize=9, color="#444444"];
+
+  start    [shape=oval, fillcolor="#DFF3E4", color="#2E7D46", label="Employee reports\nan incident"];
+  create   [label="Create ticket\n(status = new)"];
+  triage   [shape=diamond, fillcolor="#FFF6E8", color="#B4600A", label="Category and\npriority set?"];
+  assign   [label="Assign technician\n(status = assigned)"];
+  work     [label="Troubleshoot\n(status = in_progress)"];
+  netcheck [label="Record network check\n(ping / dns / traceroute)", fillcolor="#E8F6FF", color="#1F6FA8"];
+  waiting  [label="Waiting on user\nor vendor"];
+  resolved [label="Fix confirmed\n(status = resolved,\nresolved_at stamped)"];
+  closed   [label="Close ticket\n(status = closed)"];
+  history  [shape=box, style="filled", fillcolor="#F3E8FF", color="#6A3D9A", label="Incident history\n(ticket_logs + network_checks)"];
+
+  start -> create;
+  create -> triage;
+  triage -> assign [label="yes"];
+  triage -> create [label="no: ask the reporter", style=dashed];
+  assign -> work;
+  work -> netcheck [label="network fault"];
+  netcheck -> work;
+  work -> waiting [label="needs more info"];
+  waiting -> work [label="reporter replies"];
+  work -> resolved [label="cause fixed"];
+  resolved -> closed [label="reporter confirms"];
+  resolved -> work [label="not fixed", style=dashed];
+  closed -> history;
+  netcheck -> history [style=dotted];
+  work -> history [style=dotted];
+}
