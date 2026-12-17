@@ -1,0 +1,90 @@
+Git history export - it_support_incident_capstone
+Generated with: git log --graph --stat --date=iso
+Exported: 2026-12-17 00:03 UTC
+
+Note: this file was exported after the phase commits and then committed, so the
+commit that adds it is the newest one in the repository.
+
+* commit 394eaf6
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:03:55 +0200
+| 
+|     Phase 8: final report and network evidence appendix (DOCX)
+| 
+|  docs/capstone_project_report.docx   | Bin 0 -> 390281 bytes
+|  docs/network_evidence_appendix.docx | Bin 0 -> 46325 bytes
+|  2 files changed, 0 insertions(+), 0 deletions(-)
+| 
+* commit c4fde84
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:02:13 +0200
+| 
+|     Phase 7: terminal command evidence log, with the capture regenerated while recording it
+| 
+|  evidence/terminal_commands_log.txt | 436 +++++++++++++++++++++++++++++++++++
+|  network/README.md                  |   9 +-
+|  network/wireshark_capture.pcapng   | Bin 2088 -> 2088 bytes
+|  3 files changed, 441 insertions(+), 4 deletions(-)
+| 
+* commit fdb97bd
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:01:48 +0200
+| 
+|     Phase 6: network evidence - packet capture, capture tools and capture notes
+| 
+|  network/README.md                |  88 +++++++++++++++++++++++++++++++++++++
+|  network/capture_packets.py       |  77 ++++++++++++++++++++++++++++++++
+|  network/dns_responder.py         |  55 +++++++++++++++++++++++
+|  network/run_capture.sh           |  49 +++++++++++++++++++++
+|  network/wireshark_capture.pcapng | Bin 0 -> 2088 bytes
+|  5 files changed, 269 insertions(+)
+| 
+* commit f6ef36c
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:01:48 +0200
+| 
+|     Phase 5: sample data, CRUD, filters, aggregation and join queries
+| 
+|  evidence/sql_run_output.txt |  58 ++++++++++
+|  sql/queries.sql             | 242 ++++++++++++++++++++++++++++++++++++++++++
+|  2 files changed, 300 insertions(+)
+| 
+* commit fab6e22
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:01:48 +0200
+| 
+|     Phase 4: relational schema with keys, constraints and indexes
+| 
+|  sql/schema.sql | 186 +++++++++++++++++++++++++++++++++++++++++++++++++++++++
+|  1 file changed, 186 insertions(+)
+| 
+* commit c079e07
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:01:48 +0200
+| 
+|     Phase 3: workflow diagram and entity relationship diagram
+| 
+|  docs/erd.dot              | 103 ++++++++++++++++++++++++++++++++++++++++++++
+|  docs/erd.png              | Bin 0 -> 234843 bytes
+|  docs/workflow.dot         |  32 ++++++++++++++
+|  docs/workflow_diagram.png | Bin 0 -> 131327 bytes
+|  4 files changed, 135 insertions(+)
+| 
+* commit b20d93d
+| Author: ping-netbot <ping-netbot@users.noreply.github.com>
+| Date:   2026-12-17 02:01:48 +0200
+| 
+|     Phase 2: software engineering brief - problem, users, features, SDLC and API concept
+| 
+|  docs/software_engineering_brief.md | 92 ++++++++++++++++++++++++++++++++++++
+|  1 file changed, 92 insertions(+)
+| 
+* commit 07991c2
+  Author: ping-netbot <ping-netbot@users.noreply.github.com>
+  Date:   2026-12-17 02:01:46 +0200
+  
+      Phase 1: project structure, README and Git setup
+  
+   .gitignore |  8 +++++++
+   README.txt | 73 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+   2 files changed, 81 insertions(+)
